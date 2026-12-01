@@ -16,4 +16,4 @@ For updates, choose **Check updates** in the panel. Use **Update manager** for t
 https://raw.githubusercontent.com/vinayragbotra/VR_tools/main/feed
 ```
 
-3ds Max 2024–2026 on Windows. A GitHub account, Git, and ChatGPT are optional. Max 2024 legacy menus refresh after a restart.
+3ds Max 2024–2027 on Windows. A GitHub account, Git, and ChatGPT are optional. Max 2024 legacy menus refresh after a restart.
