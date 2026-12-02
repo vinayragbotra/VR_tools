@@ -1,37 +1,38 @@
 {
   "schema": 1,
-  "published": "2026-12-02T11:18:48.785393+00:00",
+  "published": "2026-12-02T11:28:43.270691+00:00",
   "manager": {
     "id": "vr-tools-manager",
-    "version": "2.1.11",
-    "package": "packages/vr-tools-manager/2.1.11.zip",
-    "sha256": "eabd76882902d4f93fc3bd346c2ea74cecd7bda7e2ead95adb2c207300827514",
+    "version": "2.1.12",
+    "package": "packages/vr-tools-manager/2.1.12.zip",
+    "sha256": "7558358dc545474cf718140a3ddfe2ed4ef8ee3018a50b75ab344a6a53f07480",
     "files": {
       "VR_tools_Panel.ms": "30092b97f3f0b20bcbe8267ca17e122194ec4429dd06c43345370ede98e51c6f",
       "VR_tools_install.ms": "7ed98726de5274eb8d51958bbef50a169ced2eb3a2f7c4b12c8620c15fabfc95",
       "VR_tools_bootstrap.py": "fde52e4634d3addc9a252ef7fe2fb8551ae67d20a97557add60172f3cf52e01d",
       "vrtools_manager/legacy.ms": "46588038c9974fad0086baeb853ff68b21039e9ef8ed77749db0194269d01f11",
-      "vrtools_manager/__init__.py": "cf74231120cc0481e3da3d1ff863d19c400877b29391e859eaf25ea33dc9989e",
+      "vrtools_manager/__init__.py": "4d67e2eb676ca9ca5752a47ef54cfe9d2eda5c97e726909fc15725079e012aa2",
       "vrtools_manager/core.py": "669b325491a756ae397d4eab8dfce5f40021e01faca3df05465edd864c440509",
       "vrtools_manager/menus.py": "78c8a73a9573ad0e08863d147d1f14756b252a57d71fb4f886d81359c7604ba9",
       "vrtools_manager/publish.py": "e5f7df5d66c8d64da078eb6a6d4b5217b85161869b73b4cbb90bd4432d607cba",
       "vrtools_manager/registration.py": "35116190e7f9342aacbe83c51e62f5400cab8bb34ba6c909647ffad470650810",
       "vrtools_manager/serve.py": "8804be39b2920052a5b69d3a328fe4972b513745b24137b8540683aa806b622b",
-      "vrtools_manager/ui.py": "ad24573c0c5382b0b24b907b09770a38613f307877213138ca985b187098be7d"
+      "vrtools_manager/ui.py": "472efa9ca08cf9d04b00d24b66a0cce808350be936a4652002e7884f706250bb",
+      "vrtools_manager/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
     },
+    "notes": "Fits the active monitor, wraps full card descriptions, and switches to one column when space is limited.",
     "name": "VR Tools Manager",
-    "min_max": 2024,
-    "notes": "Registers the VR_tools startup menus in 3ds Max 2027."
+    "min_max": 2024
   },
   "tools": [
     {
       "id": "network-sanity-check-py",
-      "version": "1.1.11",
-      "package": "packages/network-sanity-check-py/1.1.11.zip",
-      "sha256": "74d8ba072a4278773c3c4fc1c0bbdac57b13b0da934fa6859573716e8b2a90aa",
+      "version": "1.1.12",
+      "package": "packages/network-sanity-check-py/1.1.12.zip",
+      "sha256": "c44c5419614021beb09380b4c06849e909e8f39c84543d518baba5134d2c345f",
       "files": {
         "NetworkSanityCheck_py.ms": "aaefdee5467f2d16021a9e32d48d3f4fe4a8663154271d13c9d10ac106757947",
-        "nsc/__init__.py": "dd3a82b8c8d04028308e45c918c9703331b1508f0b4924b1dc64cf2704bcf47b",
+        "nsc/__init__.py": "8861a5ced8b9ef79861008c5f27621fa99181dbb54bd695735e9f7153153cd87",
         "nsc/__main__.py": "9f4a3da8a0acc33ed467570fff24ad1909ac2352bece96690e81f5d278b94372",
         "nsc/config.py": "7fc1611a83a6f195d5235e2c79a49e1d0b13590898dec3e92459cf5cd5cacb2a",
         "nsc/helpers.ms": "c15fd583cb531bcbe72f16eabb827e90633aacf1f406b08b0e00aa421e5523c5",
@@ -39,11 +40,12 @@
         "nsc/ops.py": "83fbf3c5e3a5346a0d33a80b96d924264d385680abed392f365a62d8d8d409a1",
         "nsc/qt.py": "0b258740cabaaaff7f817cd822caa33a3f94c75b401fd823eb62890741d12c4f",
         "nsc/scan.py": "68ab4dbb15730b604b0ea5fb8a53e17bd9a5a319a2a4dfff03f34560785f5bd5",
-        "nsc/ui.py": "f5ed1ee491aebad32dd89dd870712755c160a6334caa98ee02f48cb1ab1aa4a3",
+        "nsc/ui.py": "292e3fdd44b56779c7242ab1d29c03abaf064d5fbad31c71fc4b509aa4f4151f",
         "nsc/collection.py": "2977c7ada5959004ed9345a1e6a0c5c655b0596dfec87669accfb21b0f14c9f9",
-        "nsc/export_selected.py": "8b03f1b790e0d01841b80e4bc088085e9c755e9f13d76fbb43744caba8292346"
+        "nsc/export_selected.py": "8b03f1b790e0d01841b80e4bc088085e9c755e9f13d76fbb43744caba8292346",
+        "nsc/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
-      "notes": "Adds a Selected objects only checkbox, off by default. Copies filtered maps for the viewport selection to an artist-chosen folder.",
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "VR Asset Tracker",
       "main": "NetworkSanityCheck_py.ms",
       "type": "ms",
@@ -52,51 +54,54 @@
     },
     {
       "id": "remove-all-render-effects",
-      "version": "2.0.0",
-      "package": "packages/remove-all-render-effects/2.0.0.zip",
-      "sha256": "5731b0685430f5eda80bc3f15f6a124681764f9dd701933e45e06c950f181b05",
+      "version": "2.0.1",
+      "package": "packages/remove-all-render-effects/2.0.1.zip",
+      "sha256": "5706f6d86d0906ddc2efad8155cef664f5e6f31f060b8e780c084a675d5d3c02",
       "files": {
         "VRTools_RemoveAllRenderEffects.ms": "1d9ad43074f1880774dc939be7d43331452b0b2b5648e7f6994811165e7e2af4",
-        "vr_effects/ui.py": "2eb9328caebcdd004765cdeddda49e993ef210d40d8e90b560fe74473d755b2f",
-        "vr_effects/tool.py": "8b5408a33c9ee47e9d6ed9b7060db4cebd02b46929c95f3842f16bf5d9c39b55"
+        "vr_effects/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
+        "vr_effects/tool.py": "8b5408a33c9ee47e9d6ed9b7060db4cebd02b46929c95f3842f16bf5d9c39b55",
+        "vr_effects/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "Remove All Render Effects",
       "main": "VRTools_RemoveAllRenderEffects.ms",
       "type": "ms",
       "description": "Removes all entries from Environment and Effects - Effects tab",
-      "notes": "Python implementation with a consistent VR Tools interface. Close the tool before updating and reopen it from the panel.",
       "min_max": 2024
     },
     {
       "id": "vr-lightmix-setup",
-      "version": "2.0.1",
-      "package": "packages/vr-lightmix-setup/2.0.1.zip",
-      "sha256": "82684527cc350472828a7f390132bc0630ce401f16bdec5daa0e5ce7a8e7a918",
+      "version": "2.0.2",
+      "package": "packages/vr-lightmix-setup/2.0.2.zip",
+      "sha256": "de3d6b31694f3e111e11332f3e0088dc9eca26e6437bd28f8e1730ebe3ea2a21",
       "files": {
         "VR_LightmixSetup.ms": "34dfbcf7bdfff06890aab6b7d38b322a7ff42d8c325c60c4f782fe81d81a7ab3",
-        "vr_lightmix/ui.py": "2eb9328caebcdd004765cdeddda49e993ef210d40d8e90b560fe74473d755b2f",
+        "vr_lightmix/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
         "vr_lightmix/tool.py": "b5d86fe3292a24fade281821559a4c5ad83494fb336dd44b1a77003778147880",
-        "vr_lightmix/elements.py": "6416fd5d47488870017a5c0880b181953d3661d124d0b849a20dabd663d724f7"
+        "vr_lightmix/elements.py": "6416fd5d47488870017a5c0880b181953d3661d124d0b849a20dabd663d724f7",
+        "vr_lightmix/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "VR Lightmix Setup",
       "main": "VR_LightmixSetup.ms",
       "type": "ms",
       "description": "Adds LightMix and LightSelect render elements (Corona or V-Ray)",
-      "notes": "Add the shading normals pass for Corona and V-Ray.",
       "min_max": 2024
     },
     {
       "id": "vr-project-creator",
-      "version": "2.0.2",
-      "package": "packages/vr-project-creator/2.0.2.zip",
-      "sha256": "dcf1219598fac3cd9254825e60ae932dcb2e767b6eb22d4ff45d14c9d021c67b",
+      "version": "2.0.3",
+      "package": "packages/vr-project-creator/2.0.3.zip",
+      "sha256": "5f3cea4d860d3a110c1631000a4c3a875af92f6cecf74ff353b8a4d72124529c",
       "files": {
         "VR_Project_Creator_Menu.ms": "c36213d77389a9025903f342896eb5d7aeff2c0ed7a26fc4ea52ee561f774af6",
-        "vr_project/ui.py": "2eb9328caebcdd004765cdeddda49e993ef210d40d8e90b560fe74473d755b2f",
+        "vr_project/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
         "vr_project/tool.py": "0b4b1dd384df5311d413329aaf240c46d1861f05c03469665e1fe07136a06ffa",
-        "vr_project/elements.py": "6416fd5d47488870017a5c0880b181953d3661d124d0b849a20dabd663d724f7"
+        "vr_project/elements.py": "6416fd5d47488870017a5c0880b181953d3661d124d0b849a20dabd663d724f7",
+        "vr_project/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
-      "notes": "Adds client and project folder dialogs, a live scene filename preview, an optional Area suffix, and a shortcut to the current unit or shot folder.",
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "VR Project Creator",
       "main": "VR_Project_Creator_Menu.ms",
       "type": "ms",
@@ -105,15 +110,16 @@
     },
     {
       "id": "batch-render-setup",
-      "version": "2.0.1",
-      "package": "packages/batch-render-setup/2.0.1.zip",
-      "sha256": "d495d6f4dce43d14a3d181bff9f3345d979d7ca12e850b08b00c932630cfdaa4",
+      "version": "2.0.2",
+      "package": "packages/batch-render-setup/2.0.2.zip",
+      "sha256": "6900f6409d51db576fa239212bd2e9ae0f56776d3c1ece37e71879cad60bdd5e",
       "files": {
         "BatchRenderSetup.ms": "17623a0e7f4fd0bc2748675b7bcb361afca0897da6e62eadc3b0b02c86df2905",
-        "vr_batch/ui.py": "2eb9328caebcdd004765cdeddda49e993ef210d40d8e90b560fe74473d755b2f",
-        "vr_batch/tool.py": "c65653c756550533e2215c5733a06a61cb0e224f27c7ef4de0fdd540856daa9e"
+        "vr_batch/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
+        "vr_batch/tool.py": "c65653c756550533e2215c5733a06a61cb0e224f27c7ef4de0fdd540856daa9e",
+        "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
-      "notes": "The camera list grows when the window is resized. Select all, Select none, and Refresh stay directly below it.",
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "Batch Render Setup",
       "main": "BatchRenderSetup.ms",
       "type": "ms",
@@ -122,66 +128,70 @@
     },
     {
       "id": "camera-ir-lock",
-      "version": "2.0.0",
-      "package": "packages/camera-ir-lock/2.0.0.zip",
-      "sha256": "09ed834dfe1faf1a3fe4219d501e397ccf4418aa53eb49d02ec9071d554568d6",
+      "version": "2.0.1",
+      "package": "packages/camera-ir-lock/2.0.1.zip",
+      "sha256": "b8152d4a046c6753aab3d1a7bbf83fdc5d7dcf77145d606c0b13122aad1d8353",
       "files": {
         "CameraIRLock.ms": "bdcc88abb560303b6d104a45466e8f3ef4d7273c57dd9b93c7840898d84175ac",
-        "vr_camera/ui.py": "2eb9328caebcdd004765cdeddda49e993ef210d40d8e90b560fe74473d755b2f",
-        "vr_camera/tool.py": "028b619f15bf6c0db44b30eb35dcf8d346fdbbb7cc2b36a3574cf27249f664e1"
+        "vr_camera/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
+        "vr_camera/tool.py": "028b619f15bf6c0db44b30eb35dcf8d346fdbbb7cc2b36a3574cf27249f664e1",
+        "vr_camera/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "Camera IR Lock",
       "main": "CameraIRLock.ms",
       "type": "ms",
       "description": "Lock camera IR on floating viewport panels for VR renders",
-      "notes": "Python implementation with a consistent VR Tools interface. Close the tool before updating and reopen it from the panel.",
       "min_max": 2024
     },
     {
       "id": "product-render-views",
-      "version": "2.0.1",
-      "package": "packages/product-render-views/2.0.1.zip",
-      "sha256": "d516505b83d08aa60fe8939048d72a63b55cb8db5620745cc90e4b07167e4a71",
+      "version": "2.0.2",
+      "package": "packages/product-render-views/2.0.2.zip",
+      "sha256": "cbd0c27fe2a7898fa27b5d7e300e8ae68d899eed33bf74f659bd618f475e3b7f",
       "files": {
         "VR_RenderViews.ms": "b466bc261acdeb58dcb2ae14759384ca53b2266dbcea5c8b5692344284ec9da7",
-        "vr_product/ui.py": "2eb9328caebcdd004765cdeddda49e993ef210d40d8e90b560fe74473d755b2f",
-        "vr_product/tool.py": "b878eafd7398c6f587714973582cfb008bafd832c35d2a7fec6335e3b2c7ffb5"
+        "vr_product/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
+        "vr_product/tool.py": "b878eafd7398c6f587714973582cfb008bafd832c35d2a7fec6335e3b2c7ffb5",
+        "vr_product/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "Product Render Views",
       "main": "VR_RenderViews.ms",
       "type": "ms",
       "description": "Renders selected cam_<view> cameras using matching scene states",
-      "notes": "Camera checklist defaults to all eligible cameras. Both rendering actions use only checked cameras.",
       "min_max": 2024
     },
     {
       "id": "copy-paste-objects",
-      "version": "2.0.1",
-      "package": "packages/copy-paste-objects/2.0.1.zip",
-      "sha256": "90b31c311d8bf8e5e8179db732455959f6898ed25e46e301a8f763197dd288fc",
+      "version": "2.0.2",
+      "package": "packages/copy-paste-objects/2.0.2.zip",
+      "sha256": "88e736067b41745e2b5dfbbc29e2b54bcf07db5935ac9fef0eabb0f1c5a450e8",
       "files": {
         "CG_CopyPasteObjects.ms": "1aeda3a0e257a79e6e59b1481e6301e9230a328274ea234522203729ab66b640",
-        "vr_clipboard/ui.py": "2eb9328caebcdd004765cdeddda49e993ef210d40d8e90b560fe74473d755b2f",
-        "vr_clipboard/tool.py": "1527febc038b32c780c9a6c901983686a4ef5f109e18752e3b99f9b953821ab6"
+        "vr_clipboard/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
+        "vr_clipboard/tool.py": "1527febc038b32c780c9a6c901983686a4ef5f109e18752e3b99f9b953821ab6",
+        "vr_clipboard/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "Copy Paste Objects",
       "main": "CG_CopyPasteObjects.ms",
       "type": "ms",
       "description": "Copies selected objects and their material textures between 3ds Max scenes",
-      "notes": "Copies textures from selected objects into the saved destination scene maps folder. Unsaved scenes use absolute source paths.",
       "min_max": 2024
     },
     {
       "id": "render-output-version",
-      "version": "2.0.1",
-      "package": "packages/render-output-version/2.0.1.zip",
-      "sha256": "5637220b9d52a67c555cbaca7b579caeaa9abd2c2287335c281652f0e10be855",
+      "version": "2.0.2",
+      "package": "packages/render-output-version/2.0.2.zip",
+      "sha256": "40c72c27db0d34196dc515f96a4866adfdeebc09ba3125be7c528f05c6894ac6",
       "files": {
         "Render_Output_Version.ms": "23f481f0d35fc130efeff982f6beab11726bc95436e66a9f1255bfb9d8973363",
-        "vr_output/ui.py": "2eb9328caebcdd004765cdeddda49e993ef210d40d8e90b560fe74473d755b2f",
-        "vr_output/tool.py": "c90e29c4bdb7773af5ccd38eed4fe3468ba423407f1d32517012bb0a6254116c"
+        "vr_output/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
+        "vr_output/tool.py": "c90e29c4bdb7773af5ccd38eed4fe3468ba423407f1d32517012bb0a6254116c",
+        "vr_output/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
-      "notes": "Prompts before reusing an existing version folder. Confirm to update render paths, or cancel to preserve the current settings.",
+      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
       "name": "Render Output Version",
       "main": "Render_Output_Version.ms",
       "type": "ms",
