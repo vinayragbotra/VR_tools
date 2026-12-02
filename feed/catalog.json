@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-02T09:26:39.665798+00:00",
+  "published": "2026-12-02T11:18:48.785393+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.11",
@@ -190,13 +190,16 @@
     },
     {
       "id": "camera-labels",
-      "version": "1.0.1",
-      "package": "packages/camera-labels/1.0.1.zip",
-      "sha256": "b70fd40bb2f28205c38594dc07975c2016ba13d66f0783c0f208acbeb4debcee",
+      "version": "1.0.2",
+      "package": "packages/camera-labels/1.0.2.zip",
+      "sha256": "3bc9bdea50d019eeaf448887468b54c3a63c26edb6fef3d2a3e655875f12fb69",
       "files": {
-        "Camera_Labels.ms": "bffd3f7c9ba32886812ce915360bdd93144ffe552ebf77e32cf6e78f75b4e6e5"
+        "Camera_Labels.ms": "768114908b26da3aac1766ad2984fc192890af2cf90f514ebbeb059f3996271f",
+        "vr_camera_labels/ui.py": "ae0ddc80c77a2d3cdabddd952392dedcc7d2aff2a577a9f9689a26ec2ecd6ee7",
+        "vr_camera_labels/tool.py": "36688513d349c5cd6ccb2ecb6421e18a8a04b63afc76f93e60916ae74bcead3a",
+        "vr_camera_labels/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
-      "notes": "Tighter label spacing, font sizing on 3ds Max 2026.1+, and undoable viewport icon sizing for selected cameras with an Icon size setting.",
+      "notes": "Matches the VR Tools theme. Adds larger inline chevrons and a monitor-aware layout with scrolling for high-DPI displays.",
       "name": "Camera Labels",
       "main": "Camera_Labels.ms",
       "type": "ms",
