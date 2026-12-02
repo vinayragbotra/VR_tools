@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-01T06:21:46.010020+00:00",
+  "published": "2026-12-02T07:10:03.341700+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.11",
@@ -186,6 +186,21 @@
       "main": "Render_Output_Version.ms",
       "type": "ms",
       "description": "Create a render version folder and assign explicit paths to every render element",
+      "min_max": 2024
+    },
+    {
+      "id": "camera-labels",
+      "version": "1.0.0",
+      "package": "packages/camera-labels/1.0.0.zip",
+      "sha256": "9e1271e72c0856d2a800383389c76b89e7350a29d6e2d8cfff0a5549574718e5",
+      "files": {
+        "Camera_Labels.ms": "f24a0e6eaf06cfc1918bf278c3502b68c87174212f0db0f132481d7cb7822de3"
+      },
+      "name": "Camera Labels",
+      "main": "Camera_Labels.ms",
+      "type": "ms",
+      "description": "Show or hide names below visible cameras in the viewport",
+      "notes": "Shortens 360 camera labels. Larger text on 3ds Max 2026.1 and newer.",
       "min_max": 2024
     }
   ]
