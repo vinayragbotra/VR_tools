@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-02T07:10:03.341700+00:00",
+  "published": "2026-12-02T09:26:39.665798+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.11",
@@ -190,17 +190,17 @@
     },
     {
       "id": "camera-labels",
-      "version": "1.0.0",
-      "package": "packages/camera-labels/1.0.0.zip",
-      "sha256": "9e1271e72c0856d2a800383389c76b89e7350a29d6e2d8cfff0a5549574718e5",
+      "version": "1.0.1",
+      "package": "packages/camera-labels/1.0.1.zip",
+      "sha256": "b70fd40bb2f28205c38594dc07975c2016ba13d66f0783c0f208acbeb4debcee",
       "files": {
-        "Camera_Labels.ms": "f24a0e6eaf06cfc1918bf278c3502b68c87174212f0db0f132481d7cb7822de3"
+        "Camera_Labels.ms": "bffd3f7c9ba32886812ce915360bdd93144ffe552ebf77e32cf6e78f75b4e6e5"
       },
+      "notes": "Tighter label spacing, font sizing on 3ds Max 2026.1+, and undoable viewport icon sizing for selected cameras with an Icon size setting.",
       "name": "Camera Labels",
       "main": "Camera_Labels.ms",
       "type": "ms",
       "description": "Show or hide names below visible cameras in the viewport",
-      "notes": "Shortens 360 camera labels. Larger text on 3ds Max 2026.1 and newer.",
       "min_max": 2024
     }
   ]
