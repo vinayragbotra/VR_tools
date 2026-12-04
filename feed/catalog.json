@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-02T11:28:43.270691+00:00",
+  "published": "2026-12-04T13:00:49.672719+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -27,12 +27,12 @@
   "tools": [
     {
       "id": "network-sanity-check-py",
-      "version": "1.1.12",
-      "package": "packages/network-sanity-check-py/1.1.12.zip",
-      "sha256": "c44c5419614021beb09380b4c06849e909e8f39c84543d518baba5134d2c345f",
+      "version": "1.1.13",
+      "package": "packages/network-sanity-check-py/1.1.13.zip",
+      "sha256": "3476ff28813d16665366165b7482a5dc01a0311e009f3ab74482912ca27325d4",
       "files": {
         "NetworkSanityCheck_py.ms": "aaefdee5467f2d16021a9e32d48d3f4fe4a8663154271d13c9d10ac106757947",
-        "nsc/__init__.py": "8861a5ced8b9ef79861008c5f27621fa99181dbb54bd695735e9f7153153cd87",
+        "nsc/__init__.py": "33119a16cae1d21ad9f0d1239f96d333bf9dbc1107f9e6d8ea184cf3d2a1ed36",
         "nsc/__main__.py": "9f4a3da8a0acc33ed467570fff24ad1909ac2352bece96690e81f5d278b94372",
         "nsc/config.py": "7fc1611a83a6f195d5235e2c79a49e1d0b13590898dec3e92459cf5cd5cacb2a",
         "nsc/helpers.ms": "c15fd583cb531bcbe72f16eabb827e90633aacf1f406b08b0e00aa421e5523c5",
@@ -40,12 +40,11 @@
         "nsc/ops.py": "83fbf3c5e3a5346a0d33a80b96d924264d385680abed392f365a62d8d8d409a1",
         "nsc/qt.py": "0b258740cabaaaff7f817cd822caa33a3f94c75b401fd823eb62890741d12c4f",
         "nsc/scan.py": "68ab4dbb15730b604b0ea5fb8a53e17bd9a5a319a2a4dfff03f34560785f5bd5",
-        "nsc/ui.py": "292e3fdd44b56779c7242ab1d29c03abaf064d5fbad31c71fc4b509aa4f4151f",
+        "nsc/ui.py": "f5ed1ee491aebad32dd89dd870712755c160a6334caa98ee02f48cb1ab1aa4a3",
         "nsc/collection.py": "2977c7ada5959004ed9345a1e6a0c5c655b0596dfec87669accfb21b0f14c9f9",
-        "nsc/export_selected.py": "8b03f1b790e0d01841b80e4bc088085e9c755e9f13d76fbb43744caba8292346",
-        "nsc/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
+        "nsc/export_selected.py": "8b03f1b790e0d01841b80e4bc088085e9c755e9f13d76fbb43744caba8292346"
       },
-      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays.",
+      "notes": "Restores the VR Asset Tracker layout from 1.1.11 to fix the display regression.",
       "name": "VR Asset Tracker",
       "main": "NetworkSanityCheck_py.ms",
       "type": "ms",
