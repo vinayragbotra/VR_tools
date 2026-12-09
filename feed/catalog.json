@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-04T15:34:09.764574+00:00",
+  "published": "2026-12-09T09:07:19.052989+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -213,6 +213,25 @@
       "main": "Camera_Labels.ms",
       "type": "ms",
       "description": "Show or hide names below visible cameras in the viewport",
+      "min_max": 2024
+    },
+    {
+      "id": "tvrc-obstacle-deformer",
+      "version": "1.1.0",
+      "package": "packages/tvrc-obstacle-deformer/1.1.0.zip",
+      "sha256": "12fab21d0afda4eb892f8da9cf9d1da5be347323c1e15098a184c3baa012754e",
+      "files": {
+        "TVRC_ObstacleDeformer.ms": "32437543ebcf180a3557a7f7215f57429c42225c09adab502889b71229dc0189",
+        "vr_obstacle/deform.ms": "afbeef05bbd7b75ddb642b9c175ef4110ed70213097374454aaf323f0fcb46ca",
+        "vr_obstacle/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
+        "vr_obstacle/tool.py": "66835c068b8bfb3079fa8885ed05231a4534ca64aa39733eccd0f3c9fdfa28d9",
+        "vr_obstacle/ui.py": "2b38283135bf4b8c739f0b3874ba58fbe3240aabceaffc98230e9a8ddfd6e7b3"
+      },
+      "name": "TVRC Obstacle Deformer",
+      "type": "ms",
+      "main": "TVRC_ObstacleDeformer.ms",
+      "description": "Bend selected meshes around closed obstacles and restore their originals.",
+      "notes": "Themed obstacle list, deformation settings and restore controls.",
       "min_max": 2024
     }
   ]
