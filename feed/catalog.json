@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-09T09:07:19.052989+00:00",
+  "published": "2026-12-11T13:43:02.857578+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -232,6 +232,25 @@
       "main": "TVRC_ObstacleDeformer.ms",
       "description": "Bend selected meshes around closed obstacles and restore their originals.",
       "notes": "Themed obstacle list, deformation settings and restore controls.",
+      "min_max": 2024
+    },
+    {
+      "id": "random-face-material-ids",
+      "version": "1.0.0",
+      "package": "packages/random-face-material-ids/1.0.0.zip",
+      "sha256": "3fff807ffb22e00ca472d4f075084c69c252b559ad2b403272b97c7024ba65dc",
+      "files": {
+        "RandomFaceMaterialIDs.ms": "24e4be2dc7ce58889b0621b3d29f326a9efa621283b5dabf189da6803934d052",
+        "vr_random_ids/tool.py": "4e444932d916f9e53641e5c1e2b2c3ce108704394b5be7136dfbb92793025d57",
+        "vr_random_ids/ui.py": "2b38283135bf4b8c739f0b3874ba58fbe3240aabceaffc98230e9a8ddfd6e7b3",
+        "vr_random_ids/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
+        "vr_random_ids/engine.ms": "a8a861bd22ecc86de17b3e3abeff733022414d7a8bd5acfb094104ad7ad954c2"
+      },
+      "name": "Random Face Material IDs",
+      "main": "RandomFaceMaterialIDs.ms",
+      "type": "ms",
+      "description": "Randomizes material IDs on an object or selected polygons.",
+      "notes": "Modeless VR Tools panel for Editable Poly and Edit Poly.",
       "min_max": 2024
     }
   ]
