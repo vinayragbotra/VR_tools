@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-11T13:43:02.857578+00:00",
+  "published": "2026-12-13T06:34:59.775001+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -27,24 +27,24 @@
   "tools": [
     {
       "id": "network-sanity-check-py",
-      "version": "1.1.15",
-      "package": "packages/network-sanity-check-py/1.1.15.zip",
-      "sha256": "fae877d4d8679252df2e4e7de9a5f7c1ae2bb3454335fc643399492a48559636",
+      "version": "1.1.16",
+      "package": "packages/network-sanity-check-py/1.1.16.zip",
+      "sha256": "4f1d3d4f1b6c0d649aaec6d93df558031b15cd6ebbcb02acae125c89e937ed13",
       "files": {
         "NetworkSanityCheck_py.ms": "aaefdee5467f2d16021a9e32d48d3f4fe4a8663154271d13c9d10ac106757947",
-        "nsc/__init__.py": "af890264d104ae0c115a9d943069315332bea51f04ed4d02dd21f6c85448bac7",
-        "nsc/__main__.py": "9f4a3da8a0acc33ed467570fff24ad1909ac2352bece96690e81f5d278b94372",
+        "nsc/__init__.py": "9b1f1f2590dfcf7c3206f7fff042c7ef35454f881fc109c95d49485156b24855",
+        "nsc/__main__.py": "22dff237133f683af2704cca234fea4ae0fcb1a2244ea75c81b1006dbd414729",
         "nsc/config.py": "7fc1611a83a6f195d5235e2c79a49e1d0b13590898dec3e92459cf5cd5cacb2a",
-        "nsc/helpers.ms": "c15fd583cb531bcbe72f16eabb827e90633aacf1f406b08b0e00aa421e5523c5",
-        "nsc/maxops.py": "77c6b94e5b933b419cd30e8cad835a7c56be0520d3f430f6d32d979c8876c11f",
-        "nsc/ops.py": "9233e1b14c9b852a4aeef14c2623abb2ecc64763eed39c55f23d86825bd18ed8",
+        "nsc/helpers.ms": "de1328180a7b26cb745c952c68022ebc2bd9b19c84a64ac07f3a6ecedab8d5be",
+        "nsc/maxops.py": "5094e426f9e04df16a3ffd497ba4f1cca38108e0c8a47662726780607fef0e9b",
+        "nsc/ops.py": "531eb5896c709161f20676bdd33de7d928a8b61409756061f5e9d2586f0c0cf7",
         "nsc/qt.py": "0b258740cabaaaff7f817cd822caa33a3f94c75b401fd823eb62890741d12c4f",
         "nsc/scan.py": "68ab4dbb15730b604b0ea5fb8a53e17bd9a5a319a2a4dfff03f34560785f5bd5",
-        "nsc/ui.py": "f82ce9650ee7e7b504dfbe841c879e7b9b17fb49728b86ef9857694549cc0f5f",
-        "nsc/collection.py": "2977c7ada5959004ed9345a1e6a0c5c655b0596dfec87669accfb21b0f14c9f9",
-        "nsc/export_selected.py": "8b03f1b790e0d01841b80e4bc088085e9c755e9f13d76fbb43744caba8292346"
+        "nsc/ui.py": "6673265ff306fb8a820b12acc3a62dcf16a80e2f3745dbdcdb20c812f55f3253",
+        "nsc/collection.py": "82b164f2e9b24cfc757bf489acafec460e584e07d9d2e5da84813a4f1f8bc33c",
+        "nsc/export_selected.py": "c2626106ba4977fd6aa8a00f0d150318f2531da036cc151136a2eb574234693f"
       },
-      "notes": "One-click PNG conversion and relinking from Audit or Assets. An empty Maps Folder uses each source folder, including in unsaved scenes.",
+      "notes": "One-click PNG conversion and relinking from Audit or Assets. An empty Maps Folder uses each source folder, including in unsaved scenes. Collect and Relocate reuse matching Maps Folder copies for Found assets. Archive preserves scene paths. Archive and Export Selected offer a MAX version picker.",
       "name": "VR Asset Tracker",
       "main": "NetworkSanityCheck_py.ms",
       "type": "ms",
