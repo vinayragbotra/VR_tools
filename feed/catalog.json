@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-13T06:34:59.775001+00:00",
+  "published": "2026-12-14T04:58:28.292455+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -127,16 +127,16 @@
     },
     {
       "id": "camera-ir-lock",
-      "version": "2.0.3",
-      "package": "packages/camera-ir-lock/2.0.3.zip",
-      "sha256": "df7e238fc41477fe0ebf682eed5c1d4525eda2a4733fecc4b04bd1bcda485ec2",
+      "version": "2.0.4",
+      "package": "packages/camera-ir-lock/2.0.4.zip",
+      "sha256": "502fbaa1a3bc79876d45fe3a59b70da0dc054627cb124df3662ab23a577d889d",
       "files": {
         "CameraIRLock.ms": "bdcc88abb560303b6d104a45466e8f3ef4d7273c57dd9b93c7840898d84175ac",
-        "vr_camera/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94",
-        "vr_camera/tool.py": "028b619f15bf6c0db44b30eb35dcf8d346fdbbb7cc2b36a3574cf27249f664e1",
-        "vr_camera/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
+        "vr_camera/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
+        "vr_camera/tool.py": "1799c393c3c99af4a152e1723a05292f20d64e362090b47f8b7ce60b332c2a94",
+        "vr_camera/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94"
       },
-      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays. Fixes section spacing and panel backgrounds at 150% display scaling. Uses the Camera IR Lock dark background in floating panels.",
+      "notes": "Adds a Refresh cameras button to update the camera list without reopening the panel. Fits the active monitor and keeps controls reachable with 150% scaling.",
       "name": "Camera IR Lock",
       "main": "CameraIRLock.ms",
       "type": "ms",
