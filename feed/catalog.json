@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-14T04:58:28.292455+00:00",
+  "published": "2026-12-16T10:15:50Z",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -109,16 +109,16 @@
     },
     {
       "id": "batch-render-setup",
-      "version": "2.0.4",
-      "package": "packages/batch-render-setup/2.0.4.zip",
-      "sha256": "d0057c3fcdea8d299b77ed960e75e2b7a0dd5e219e47d5361bd25d531a0dc8f3",
+      "version": "2.0.5",
+      "package": "packages/batch-render-setup/2.0.5.zip",
+      "sha256": "8cdfce7eba536351f9bb825dc248702aa32ccc5bb5e4736f87c62a189552b3be",
       "files": {
         "BatchRenderSetup.ms": "17623a0e7f4fd0bc2748675b7bcb361afca0897da6e62eadc3b0b02c86df2905",
-        "vr_batch/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94",
-        "vr_batch/tool.py": "297deae7743f2d9883f514c582d353dc3f3348afdea7c01c6527696083322ea9",
-        "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
+        "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
+        "vr_batch/tool.py": "4c3bd178dad8f2c42dffe48d3195a70e8b1dc48969fa4828b6995747f88432da",
+        "vr_batch/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94"
       },
-      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays. Fixes section spacing and panel backgrounds at 150% display scaling. Uses the Camera IR Lock dark background in floating panels.",
+      "notes": "Uses the active V-Ray sampler's supported quality threshold property and skips unavailable settings safely.",
       "name": "Batch Render Setup",
       "main": "BatchRenderSetup.ms",
       "type": "ms",
