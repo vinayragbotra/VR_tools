@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-16T11:50:57Z",
+  "published": "2026-12-16T12:14:00Z",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -109,17 +109,17 @@
     },
     {
       "id": "batch-render-setup",
-      "version": "2.0.7",
-      "package": "packages/batch-render-setup/2.0.7.zip",
-      "sha256": "9994baeee52c9a008e9057c3aff387712429737dd566c60d8de0ff09d6ef8ba9",
+      "version": "2.0.8",
+      "package": "packages/batch-render-setup/2.0.8.zip",
+      "sha256": "a040a92fd4ac2a333fc98b5ad3e0f0ab0eac2882420469cd818d6f40a5798515",
       "files": {
         "BatchRenderSetup.ms": "17623a0e7f4fd0bc2748675b7bcb361afca0897da6e62eadc3b0b02c86df2905",
         "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_batch/tool.py": "30e70e1f9692adb255e02f47f7e13e72725e9aae3f7ee0b0b22fca28b40d6177",
+        "vr_batch/tool.py": "97ef6f0d499cc3f742abba77fad7f3056c1cc5b3544f82ecd26972c18f6a01b1",
         "vr_batch/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94",
-        "vr_batch/denoise.py": "ceaad788189b94367e94fd4e1e9183eec2623ef2ef360ac21bca1ac51a1c8b78"
+        "vr_batch/denoise.py": "203408d4ea74e9fbcec73872a71cdeee3a735bfa17c8786f05f212ac2436bc32"
       },
-      "notes": "V-Ray and Corona denoising controls, beauty-only previews, individual final passes and restoration of temporary denoise settings.",
+      "notes": "Corona uses a decimal denoise amount and keeps the scene blend amount unless edited. Pass selection is now V-Ray only. Corona pass denoising settings are preserved.",
       "name": "Batch Render Setup",
       "main": "BatchRenderSetup.ms",
       "type": "ms",
