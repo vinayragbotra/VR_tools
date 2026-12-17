@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-17T10:45:00Z",
+  "published": "2026-12-17T11:15:00Z",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -128,16 +128,16 @@
     },
     {
       "id": "camera-ir-lock",
-      "version": "2.0.6",
-      "package": "packages/camera-ir-lock/2.0.6.zip",
-      "sha256": "4340d8b9e4b961634a43a1382fed88f2617bc4268765422dbc262a55d9bdc8a4",
+      "version": "2.0.7",
+      "package": "packages/camera-ir-lock/2.0.7.zip",
+      "sha256": "0e9951dcf46cdd332a9572afefb1de62d2e1dc6c3d466fe56e652848a495596f",
       "files": {
         "CameraIRLock.ms": "bdcc88abb560303b6d104a45466e8f3ef4d7273c57dd9b93c7840898d84175ac",
         "vr_camera/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_camera/tool.py": "54ed13798c1ef942d25d60da80a38f50c63b135424021273f5da71156ea52aab",
+        "vr_camera/tool.py": "f4c64849b489e7ce7c1231322505f1dc1a4df1b407cfb1c766054317dfdd5bd8",
         "vr_camera/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94"
       },
-      "notes": "Perspective locks Quad 4 in the standard four-viewport layout; camera choices continue to use floating viewports.",
+      "notes": "Restores the Perspective view option in a floating viewport. Camera choices use floating viewports as before.",
       "name": "Camera IR Lock",
       "main": "CameraIRLock.ms",
       "type": "ms",
