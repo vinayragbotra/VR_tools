@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-19T11:49:52Z",
+  "published": "2026-12-19T13:16:34Z",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -253,6 +253,22 @@
       "description": "Randomizes material IDs on an object or selected polygons.",
       "notes": "Modeless VR Tools panel for Editable Poly and Edit Poly.",
       "min_max": 2024
+    },
+    {
+      "id": "orbit-live",
+      "version": "1.0.0",
+      "package": "packages/orbit-live/1.0.0.zip",
+      "sha256": "b71af825b2bcf1c8952c30eac43341021bd21dd5a34eac53f11e56bb76087f7a",
+      "files": {
+        "OrbitLive.ms": "ccb32d512d21f39561a7b7a6efd8839f9b30fee586b365db0660f5aa07891936",
+        "OrbitLive.py": "96b2baa90e300c41bafeef4ccd2d9a4911e19f996ac75c0c28629ebdcfa0bc32"
+      },
+      "name": "Orbit Live",
+      "main": "OrbitLive.ms",
+      "type": "ms",
+      "description": "Explore 360 panoramas from Corona Beauty or an image file. Drag to look around and scroll to zoom.",
+      "notes": "Choose 1K, 2K or 4K live previews. Requires PySide6 and OpenGL 3.3. Live IR requires Corona.",
+      "min_max": 2025
     }
   ]
 }
