@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-17T11:15:00Z",
+  "published": "2026-12-19T11:49:52Z",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -90,17 +90,17 @@
     },
     {
       "id": "vr-project-creator",
-      "version": "2.0.5",
-      "package": "packages/vr-project-creator/2.0.5.zip",
-      "sha256": "d610840597e2394ab07eb60e77cf3cb4007aaaae78e9c40d5b0397e06b4c3075",
+      "version": "2.0.6",
+      "package": "packages/vr-project-creator/2.0.6.zip",
+      "sha256": "15baaf2a65a2474989050edde04566c8be7ebf4d9a98d01f8747ca83a54c7ee2",
       "files": {
         "VR_Project_Creator_Menu.ms": "c36213d77389a9025903f342896eb5d7aeff2c0ed7a26fc4ea52ee561f774af6",
         "vr_project/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94",
-        "vr_project/tool.py": "0b4b1dd384df5311d413329aaf240c46d1861f05c03469665e1fe07136a06ffa",
+        "vr_project/tool.py": "5bce3a1302f17c524ad5aa5389d8c4dacaf3839100dd7b6efba6e0fbe8339575",
         "vr_project/elements.py": "6416fd5d47488870017a5c0880b181953d3661d124d0b849a20dabd663d724f7",
         "vr_project/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121"
       },
-      "notes": "Fits the active monitor and keeps controls reachable by scrolling on high-DPI or smaller displays. Fixes section spacing and panel backgrounds at 150% display scaling. Uses the Camera IR Lock dark background in floating panels.",
+      "notes": "Use Settings beside Base folder to add, edit or remove project locations and save a default for this Windows user. Offline locations stay saved.",
       "name": "VR Project Creator",
       "main": "VR_Project_Creator_Menu.ms",
       "type": "ms",
