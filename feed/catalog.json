@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-19T14:10:46Z",
+  "published": "2026-12-19T14:34:05Z",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -256,18 +256,18 @@
     },
     {
       "id": "orbit-live",
-      "version": "1.0.2",
-      "package": "packages/orbit-live/1.0.2.zip",
-      "sha256": "b3af536f58570180e2c5ac5338492be7d33db5ce8da34c5e4a19357d1d273a66",
+      "version": "1.0.3",
+      "package": "packages/orbit-live/1.0.3.zip",
+      "sha256": "c1ef11f62133f4412e0e402e6a7ee99de7d70e9f510f71d20e331252a99153a7",
       "files": {
         "OrbitLive.ms": "ccb32d512d21f39561a7b7a6efd8839f9b30fee586b365db0660f5aa07891936",
-        "OrbitLive.py": "9864377dab9b571e39a2e4860131bbb98371d2306e73d1b9a769567092232661"
+        "OrbitLive.py": "6242e6f8de08d573d8eb652c16fbc8d15a9620c8f1dd573bcb205e319d3c46ac"
       },
       "name": "Orbit Live",
       "main": "OrbitLive.ms",
       "type": "ms",
       "description": "Explore 360 panoramas from Corona Beauty or an image file. Drag to look around and scroll to zoom.",
-      "notes": "Full-resolution Corona IR now uses in-memory frame transfers and reuses GPU textures. Check the status bar for RAM or BMP fallback. Requires PySide6 and OpenGL 3.3.",
+      "notes": "Releases temporary bitmaps promptly, corrects image orientation on the GPU and skips repeated IR captures between passes. Use Refresh for an immediate full-resolution update.",
       "min_max": 2025
     }
   ]
