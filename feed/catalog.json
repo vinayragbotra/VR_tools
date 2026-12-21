@@ -27,12 +27,12 @@
   "tools": [
     {
       "id": "network-sanity-check-py",
-      "version": "1.1.17",
-      "package": "packages/network-sanity-check-py/1.1.17.zip",
-      "sha256": "9af841c54871df69467e52331745a952d51b989a598c35c60a28f335230f5de3",
+      "version": "1.1.18",
+      "package": "packages/network-sanity-check-py/1.1.18.zip",
+      "sha256": "6490f4e042e09311c70e33c7f833b221ac8f56c818413f98587ecf1aaee1925d",
       "files": {
         "NetworkSanityCheck_py.ms": "aaefdee5467f2d16021a9e32d48d3f4fe4a8663154271d13c9d10ac106757947",
-        "nsc/__init__.py": "a33ff7d702ffbf2102c6f13c39f632e3e239ec9b0519cfac5a9c370abc5ca429",
+        "nsc/__init__.py": "af6d33889c4c500f547e60c356682ff16d45b0fa1f7344e3424378037d724c08",
         "nsc/__main__.py": "22dff237133f683af2704cca234fea4ae0fcb1a2244ea75c81b1006dbd414729",
         "nsc/config.py": "7fc1611a83a6f195d5235e2c79a49e1d0b13590898dec3e92459cf5cd5cacb2a",
         "nsc/helpers.ms": "de1328180a7b26cb745c952c68022ebc2bd9b19c84a64ac07f3a6ecedab8d5be",
@@ -40,7 +40,7 @@
         "nsc/ops.py": "531eb5896c709161f20676bdd33de7d928a8b61409756061f5e9d2586f0c0cf7",
         "nsc/qt.py": "0b258740cabaaaff7f817cd822caa33a3f94c75b401fd823eb62890741d12c4f",
         "nsc/scan.py": "68ab4dbb15730b604b0ea5fb8a53e17bd9a5a319a2a4dfff03f34560785f5bd5",
-        "nsc/ui.py": "8529d615f1487a03c441cd11213836dcea68023974b4c1481b3b736d2ef6a826",
+        "nsc/ui.py": "a54c217df98b32e8637b77e72b1745d9aa4394a2b6d19534beb6789d5c93e889",
         "nsc/collection.py": "82b164f2e9b24cfc757bf489acafec460e584e07d9d2e5da84813a4f1f8bc33c",
         "nsc/export_selected.py": "c2626106ba4977fd6aa8a00f0d150318f2531da036cc151136a2eb574234693f"
       },
@@ -49,7 +49,7 @@
       "type": "ms",
       "description": "Find, verify, collect, and relink scene assets in 3ds Max",
       "min_max": 2024,
-      "notes": "Shared OK, Outside Maps, Found and Missing filters in Assets and Audit > TIFF / TX / TIF. Convert only checked visible textures."
+      "notes": "Audit filters by TX, TIF and TIFF independently of the Assets status filters. Convert only checked visible textures."
     },
     {
       "id": "remove-all-render-effects",
