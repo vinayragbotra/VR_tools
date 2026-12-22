@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-22T06:18:15.954704+00:00",
+  "published": "2026-12-22T07:20:07.261196+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -109,21 +109,21 @@
     },
     {
       "id": "batch-render-setup",
-      "version": "2.4.1",
-      "package": "packages/batch-render-setup/2.4.1.zip",
-      "sha256": "cd3f1b4133c77a8db7c176f6b88a94bccdb5ce3752871ac40a33f6ab5746d83a",
+      "version": "2.5.0",
+      "package": "packages/batch-render-setup/2.5.0.zip",
+      "sha256": "74c10cfb91cbd21bda014876acfea11463ec24f001acaf3062ea9b97f8180335",
       "files": {
         "BatchRenderSetup.ms": "17623a0e7f4fd0bc2748675b7bcb361afca0897da6e62eadc3b0b02c86df2905",
         "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_batch/tool.py": "f9385773b6db369374cfd285b29f0be949bee8e9fd2678b196bcc8604d0c5134",
+        "vr_batch/tool.py": "3bf2fdc794ccfe37a92216f236ca187a85a565b8a163a00f692acc7201b95bd9",
         "vr_batch/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94",
-        "vr_batch/denoise.py": "f02befbeeeee4adbccd0a7e2d1debe63894438482c14e5c65ef50e17f044ff29"
+        "vr_batch/denoise.py": "fbc69b5e9e5590e6e8ee373e28136dbd1e3296aaa596c058ef7b64ef36a4ed2d"
       },
       "name": "Batch Render Setup",
       "main": "BatchRenderSetup.ms",
       "type": "ms",
       "description": "Batch render setup utility with preview and final passes",
-      "notes": "Asks before removing existing Batch Render views and restores them on failure. Restores scene settings after final renders and before another scene opens. V-Ray GPU quality, Final quality 25, Intel denoising, LightMix denoising, Corona AI engines and pass list, Corona time and noise limits. Element naming is stored in the submitted scene for farm workers. Verify it on your farm before use.",
+      "notes": "V-Ray Final saves Beauty and every render element as separate files in the chosen format, with Beauty and ticked passes denoised. Protects existing Batch Render views and restores scene settings. V-Ray GPU quality, Intel denoising and Corona AI engines. Farm workers use steps stored in the submitted scene. Verify one net render before relying on it.",
       "min_max": 2024
     },
     {
