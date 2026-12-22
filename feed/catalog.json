@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-22T07:20:07.261196+00:00",
+  "published": "2026-12-22T08:26:53.590769+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -109,21 +109,23 @@
     },
     {
       "id": "batch-render-setup",
-      "version": "2.5.0",
-      "package": "packages/batch-render-setup/2.5.0.zip",
-      "sha256": "74c10cfb91cbd21bda014876acfea11463ec24f001acaf3062ea9b97f8180335",
+      "version": "2.6.0",
+      "package": "packages/batch-render-setup/2.6.0.zip",
+      "sha256": "57afc228211bd0b6e6510cc5af88aefce81c4cdc1fec1fef60a6d75d4c597b54",
       "files": {
         "BatchRenderSetup.ms": "17623a0e7f4fd0bc2748675b7bcb361afca0897da6e62eadc3b0b02c86df2905",
         "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_batch/tool.py": "3bf2fdc794ccfe37a92216f236ca187a85a565b8a163a00f692acc7201b95bd9",
-        "vr_batch/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94",
-        "vr_batch/denoise.py": "fbc69b5e9e5590e6e8ee373e28136dbd1e3296aaa596c058ef7b64ef36a4ed2d"
+        "vr_batch/tool.py": "aca2b63a20ef63d50ecb1c7206d3d8536c088fdbfab0dd8b70aa5f94a03d0028",
+        "vr_batch/ui.py": "37cf4fd8c5f65e05bce0b44a2854c4a98f2e5ad6c36db6df954c227e0eab8c71",
+        "vr_batch/denoise.py": "8d356604b3ba47bb50fd6683d95740d6351f9baefb76ab5957d526f8a51dbd57",
+        "vr_batch/look.py": "469504c62454344cf714a1364e111a8de9c309988bb96aded71e74c2926d0405",
+        "vr_batch/look_style.py": "ee005518d0da4a29e89b474d0aaefb24472fd222bc56c7620a54ceeb45d64796"
       },
       "name": "Batch Render Setup",
       "main": "BatchRenderSetup.ms",
       "type": "ms",
       "description": "Batch render setup utility with preview and final passes",
-      "notes": "V-Ray Final saves Beauty and every render element as separate files in the chosen format, with Beauty and ticked passes denoised. Protects existing Batch Render views and restores scene settings. V-Ray GPU quality, Intel denoising and Corona AI engines. Farm workers use steps stored in the submitted scene. Verify one net render before relying on it.",
+      "notes": "New rounded dark look with one-click choices and switches. Opens correctly after an update without restarting Max. V-Ray Final saves Beauty and every render element as separate files in the chosen format, with Beauty and ticked passes denoised. Protects existing Batch Render views and restores scene settings. V-Ray GPU quality, Intel denoising and Corona AI engines. Farm workers use steps stored in the submitted scene. Verify one net render before relying on it.",
       "min_max": 2024
     },
     {
