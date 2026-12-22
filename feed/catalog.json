@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-21T17:02:42.919521+00:00",
+  "published": "2026-12-22T06:18:15.954704+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.12",
@@ -109,21 +109,21 @@
     },
     {
       "id": "batch-render-setup",
-      "version": "2.4.0",
-      "package": "packages/batch-render-setup/2.4.0.zip",
-      "sha256": "052174c94a9175a81dbb4f7b2c4731d6fd243f2465a52ef333540259bcff77e3",
+      "version": "2.4.1",
+      "package": "packages/batch-render-setup/2.4.1.zip",
+      "sha256": "cd3f1b4133c77a8db7c176f6b88a94bccdb5ce3752871ac40a33f6ab5746d83a",
       "files": {
         "BatchRenderSetup.ms": "17623a0e7f4fd0bc2748675b7bcb361afca0897da6e62eadc3b0b02c86df2905",
         "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_batch/tool.py": "111bdc2f69af201a124448a40c2b863a081f4c5f5b0a36766d00d7d3e95694e8",
+        "vr_batch/tool.py": "f9385773b6db369374cfd285b29f0be949bee8e9fd2678b196bcc8604d0c5134",
         "vr_batch/ui.py": "d27f71c8fb7c4b6cd6aa8cbd925538257bce1f2719eb05b90cf51afdead87f94",
-        "vr_batch/denoise.py": "203408d4ea74e9fbcec73872a71cdeee3a735bfa17c8786f05f212ac2436bc32"
+        "vr_batch/denoise.py": "f02befbeeeee4adbccd0a7e2d1debe63894438482c14e5c65ef50e17f044ff29"
       },
       "name": "Batch Render Setup",
       "main": "BatchRenderSetup.ms",
       "type": "ms",
       "description": "Batch render setup utility with preview and final passes",
-      "notes": "Selected camera output names, Last and Current Version columns, lowercase versions and direct version-folder creation and opening. Reveal File removed.",
+      "notes": "Asks before removing existing Batch Render views and restores them on failure. Restores scene settings after final renders and before another scene opens. V-Ray GPU quality, Final quality 25, Intel denoising, LightMix denoising, Corona AI engines and pass list, Corona time and noise limits. Element naming is stored in the submitted scene for farm workers. Verify it on your farm before use.",
       "min_max": 2024
     },
     {
