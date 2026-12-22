@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-22T12:08:06.033691+00:00",
+  "published": "2026-12-22T14:05:37.094947+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.13",
@@ -29,31 +29,31 @@
   "tools": [
     {
       "id": "network-sanity-check-py",
-      "version": "1.1.19",
-      "package": "packages/network-sanity-check-py/1.1.19.zip",
-      "sha256": "8babff8406e0e87f84446c456c5a9dd2e91fda15a02b805a3e06f6c3bfb6c336",
+      "version": "1.1.20",
+      "package": "packages/network-sanity-check-py/1.1.20.zip",
+      "sha256": "8a044d24c13c7f58b2dad27285ed326c0afb1c65741af0cce4a63013999a0a3e",
       "files": {
         "NetworkSanityCheck_py.ms": "aaefdee5467f2d16021a9e32d48d3f4fe4a8663154271d13c9d10ac106757947",
-        "nsc/__init__.py": "d1c281f28c05a5292b39f1191b46697dd0ed620a1f25f02258571595df17320c",
-        "nsc/__main__.py": "22dff237133f683af2704cca234fea4ae0fcb1a2244ea75c81b1006dbd414729",
-        "nsc/collection.py": "82b164f2e9b24cfc757bf489acafec460e584e07d9d2e5da84813a4f1f8bc33c",
+        "nsc/__init__.py": "f4d688eb4dc79f5a1273440fefea06f64e7e178ec39f1eba5393c494a13c3080",
+        "nsc/__main__.py": "e6b0b3a625575e84efbd350bd75571ce989379d2bf7983d448db06d0bd48201a",
+        "nsc/collection.py": "8bc146f37950389ae5ec6809fe1250970ab926d65fd6851aac8b8c83acf789e4",
         "nsc/config.py": "7fc1611a83a6f195d5235e2c79a49e1d0b13590898dec3e92459cf5cd5cacb2a",
-        "nsc/export_selected.py": "c2626106ba4977fd6aa8a00f0d150318f2531da036cc151136a2eb574234693f",
-        "nsc/helpers.ms": "de1328180a7b26cb745c952c68022ebc2bd9b19c84a64ac07f3a6ecedab8d5be",
+        "nsc/export_selected.py": "04ca5c391fc148ae727a83173874b8a99a4705ffcd97f979310c145959436a78",
+        "nsc/helpers.ms": "8241a2de6167af7277f3e8aa5c88f382eae8f5d2f529d9ca66e29ca205277217",
         "nsc/look.py": "146bda0634b10396a1bd6aa6f6c9029f88ea2a9f113e0189973e50fda40882cf",
         "nsc/look_style.py": "7407524a25160ed9c97582e308b2b9c9dc9f4c4f4f06900a17097fd53772094e",
-        "nsc/maxops.py": "5094e426f9e04df16a3ffd497ba4f1cca38108e0c8a47662726780607fef0e9b",
-        "nsc/ops.py": "531eb5896c709161f20676bdd33de7d928a8b61409756061f5e9d2586f0c0cf7",
+        "nsc/maxops.py": "6a1d036a4f31b23dc7d2000f9c2cb3f0ffb45fddc724c218ec3d6f0c8c2561c8",
+        "nsc/ops.py": "7240f5e32719a183958eebf2cbfe2b50f90bc843b050d8ba5f978fe4537c03b3",
         "nsc/qt.py": "0b258740cabaaaff7f817cd822caa33a3f94c75b401fd823eb62890741d12c4f",
-        "nsc/scan.py": "68ab4dbb15730b604b0ea5fb8a53e17bd9a5a319a2a4dfff03f34560785f5bd5",
-        "nsc/ui.py": "620a66f397e149193fba1d8ccffcb8acfd824012e675880475f71c75f004e36a"
+        "nsc/scan.py": "0b139b147ad244f419444765499ecbd79b26069785d614f1f4500b742c34ef92",
+        "nsc/ui.py": "1268253d7e76921a904f06e550214c3f4b77a79a3713be775b280b9b53d85d60"
       },
       "name": "VR Asset Tracker",
       "main": "NetworkSanityCheck_py.ms",
       "type": "ms",
       "description": "Find, verify, collect, and relink scene assets in 3ds Max",
       "min_max": 2024,
-      "notes": "New rounded dark look, matching Batch Render. Larger rows and tick boxes. Scanning, converting and collecting work as before."
+      "notes": "Safer collecting and archiving: same-name files are no longer mixed up, and existing folders are never deleted. UDIM textures are supported, XRef scenes stay linked, full scans are much faster, and Prepare for render also collects textures."
     },
     {
       "id": "remove-all-render-effects",
