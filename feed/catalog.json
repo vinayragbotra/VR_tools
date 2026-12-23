@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-23T09:32:30.690551+00:00",
+  "published": "2026-12-23T14:14:36.991690+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.15",
@@ -139,22 +139,19 @@
     },
     {
       "id": "camera-ir-lock",
-      "version": "2.0.8",
-      "package": "packages/camera-ir-lock/2.0.8.zip",
-      "sha256": "025fda53a774094266fb6ceb1bd602d2c155eda3b9bc549c7d41811cfaaacfd0",
+      "version": "2.0.9",
+      "package": "packages/camera-ir-lock/2.0.9.zip",
+      "sha256": "5fc042d0bf8e0a44ab66d9aac85b1f4e52936ff4035ee029d51cf7db5dd68a2b",
       "files": {
         "CameraIRLock.ms": "bdcc88abb560303b6d104a45466e8f3ef4d7273c57dd9b93c7840898d84175ac",
-        "vr_camera/look.py": "146bda0634b10396a1bd6aa6f6c9029f88ea2a9f113e0189973e50fda40882cf",
-        "vr_camera/look_style.py": "7407524a25160ed9c97582e308b2b9c9dc9f4c4f4f06900a17097fd53772094e",
-        "vr_camera/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_camera/tool.py": "43359a854418ea075501f65e44b6ddce0ca1d1fcb3422cbb320fd801568f3f20",
-        "vr_camera/ui.py": "1f1597a678a8e5a116304120e64f53f84a66d2856d7f2717f7568a491b42cf78"
+        "vr_camera/ui.py": "e8a6106c6ba69c7c1fecbec5176337019f987b6cbbbbe8ab7960ce0624fb3341",
+        "vr_camera/tool.py": "d8c2b8d271acd250a576b7e0af3dce4f449f3a548dc0e6ff74c58c2e375058de"
       },
-      "notes": "New rounded dark look, matching Batch Render. Opens wide enough to show every control.",
       "name": "Camera IR Lock",
       "main": "CameraIRLock.ms",
       "type": "ms",
       "description": "Lock camera IR on floating viewport panels for VR renders",
+      "notes": "Uses standard Max controls. Refresh Cameras updates the list and keeps the selected camera when available.",
       "min_max": 2024
     },
     {
