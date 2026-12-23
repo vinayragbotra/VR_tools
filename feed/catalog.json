@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-23T08:52:52.378811+00:00",
+  "published": "2026-12-23T09:32:30.690551+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.15",
@@ -97,15 +97,15 @@
     },
     {
       "id": "vr-project-creator",
-      "version": "2.0.8",
-      "package": "packages/vr-project-creator/2.0.8.zip",
-      "sha256": "c3965ccea2f02e5fbf31c6581471df3db4a324e5e1f52936fd947bca413ff25d",
+      "version": "2.0.9",
+      "package": "packages/vr-project-creator/2.0.9.zip",
+      "sha256": "7359d3ea4880cf2f219347dc0c128e81551497f07499e445634a17e71e79c0b2",
       "files": {
         "vr_project/elements.py": "6416fd5d47488870017a5c0880b181953d3661d124d0b849a20dabd663d724f7",
         "vr_project/look.py": "146bda0634b10396a1bd6aa6f6c9029f88ea2a9f113e0189973e50fda40882cf",
         "vr_project/look_style.py": "7407524a25160ed9c97582e308b2b9c9dc9f4c4f4f06900a17097fd53772094e",
         "vr_project/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_project/tool.py": "de3ae34723160122150da39efef12ab499a01755cd497caaee362728820d789d",
+        "vr_project/tool.py": "d4d8db00a0d3b0e65d2f1b99d93b31d4cc2fda60ae63cec41d56a1f95c8119c6",
         "vr_project/ui.py": "1f1597a678a8e5a116304120e64f53f84a66d2856d7f2717f7568a491b42cf78",
         "VR_Project_Creator_Menu.ms": "c36213d77389a9025903f342896eb5d7aeff2c0ed7a26fc4ea52ee561f774af6"
       },
@@ -113,7 +113,7 @@
       "main": "VR_Project_Creator_Menu.ms",
       "type": "ms",
       "description": "Creates VR project folder structure with render setup and 360 camera",
-      "notes": "Adds 4.5BHK and 5BHK. Unit folders and scene names include Additional Info and the optional _unfurn suffix. Save a preferred renderer per user in Settings.",
+      "notes": "Fixes garbled text in the base folder list and Browse button.",
       "min_max": 2024
     },
     {
