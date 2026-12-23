@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-23T05:01:31.568610+00:00",
+  "published": "2026-12-23T05:15:29.244149+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.14",
@@ -238,23 +238,25 @@
     },
     {
       "id": "tvrc-obstacle-deformer",
-      "version": "1.1.1",
-      "package": "packages/tvrc-obstacle-deformer/1.1.1.zip",
-      "sha256": "5e281af6279ab5577487d23432111d3309589ee186571e8a53f68697cbee2a81",
+      "version": "1.2.0",
+      "package": "packages/tvrc-obstacle-deformer/1.2.0.zip",
+      "sha256": "7ebd1229c05149f078a4851a959a58e6af4773a3803c2805505e46fa42d34083",
       "files": {
         "TVRC_ObstacleDeformer.ms": "32437543ebcf180a3557a7f7215f57429c42225c09adab502889b71229dc0189",
-        "vr_obstacle/deform.ms": "afbeef05bbd7b75ddb642b9c175ef4110ed70213097374454aaf323f0fcb46ca",
+        "vr_obstacle/deform.ms": "05aef9d582ed5599fcbc27680bdbbedbf2aa20f9ede6db786cf6a17ff39880d2",
+        "vr_obstacle/engine.cs": "dabf9e175b60d6f8e131d9cda452b56d3ee3e381dd966a18b219fc7e4c40f50f",
+        "vr_obstacle/engine.dll": "4083dfb258e202144b031e230479c400e3931c1f59e99f4fb001f3805baf34dd",
         "vr_obstacle/look.py": "146bda0634b10396a1bd6aa6f6c9029f88ea2a9f113e0189973e50fda40882cf",
         "vr_obstacle/look_style.py": "7407524a25160ed9c97582e308b2b9c9dc9f4c4f4f06900a17097fd53772094e",
         "vr_obstacle/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_obstacle/tool.py": "64018d0a17484df3cf93f9230b96074043aa7b7737983d4bfaaf1023a1023cab",
+        "vr_obstacle/tool.py": "bccd36e623fb0929a51a48625c9cd87e926068a77a680a8c70a0d62c17e4f0c9",
         "vr_obstacle/ui.py": "1f1597a678a8e5a116304120e64f53f84a66d2856d7f2717f7568a491b42cf78"
       },
       "name": "TVRC Obstacle Deformer",
       "type": "ms",
       "main": "TVRC_ObstacleDeformer.ms",
       "description": "Bend selected meshes around closed obstacles and restore their originals.",
-      "notes": "New rounded dark look, matching Batch Render.",
+      "notes": "New Live mode bends objects while you drag them, and new Keep folds keeps curtain folds at the contact. Wide curtains now go around narrow posts, objects on the floor stay above it, and the bend is saved as a normal Morpher modifier.",
       "min_max": 2024
     },
     {
