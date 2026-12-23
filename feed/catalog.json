@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-23T14:14:36.991690+00:00",
+  "published": "2026-12-23T14:26:40.453279+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.15",
@@ -139,19 +139,19 @@
     },
     {
       "id": "camera-ir-lock",
-      "version": "2.0.9",
-      "package": "packages/camera-ir-lock/2.0.9.zip",
-      "sha256": "5fc042d0bf8e0a44ab66d9aac85b1f4e52936ff4035ee029d51cf7db5dd68a2b",
+      "version": "2.0.10",
+      "package": "packages/camera-ir-lock/2.0.10.zip",
+      "sha256": "61f737dcb3c066de6c5055c0d82dc2d84b41712fcae61640ef5a33d6c86286de",
       "files": {
         "CameraIRLock.ms": "bdcc88abb560303b6d104a45466e8f3ef4d7273c57dd9b93c7840898d84175ac",
         "vr_camera/ui.py": "e8a6106c6ba69c7c1fecbec5176337019f987b6cbbbbe8ab7960ce0624fb3341",
-        "vr_camera/tool.py": "d8c2b8d271acd250a576b7e0af3dce4f449f3a548dc0e6ff74c58c2e375058de"
+        "vr_camera/tool.py": "9cacee14e91c830e8048d665171d830aa44d90015a961c419339f1b9e5b4e3b7"
       },
       "name": "Camera IR Lock",
       "main": "CameraIRLock.ms",
       "type": "ms",
       "description": "Lock camera IR on floating viewport panels for VR renders",
-      "notes": "Uses standard Max controls. Refresh Cameras updates the list and keeps the selected camera when available.",
+      "notes": "Larger camera selector with 13 pt text for the selected view and dropdown list.",
       "min_max": 2024
     },
     {
