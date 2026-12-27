@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-23T14:26:40.453279+00:00",
+  "published": "2026-12-27T13:51:55.996888+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.15",
@@ -76,11 +76,11 @@
     },
     {
       "id": "vr-lightmix-setup",
-      "version": "2.0.5",
-      "package": "packages/vr-lightmix-setup/2.0.5.zip",
-      "sha256": "300f00431ed55a31842ffcd3b8ab25dd9009e5de0de40adc2121e24dff7c7132",
+      "version": "2.0.6",
+      "package": "packages/vr-lightmix-setup/2.0.6.zip",
+      "sha256": "26b57c1b3f420fe354c5b309c69ba4f61189f44cc31801334818ab4bcd917df6",
       "files": {
-        "vr_lightmix/elements.py": "10b1b1f86e2cbd66d511dc81fb817b226b85126cd8e38839acce0a084dbd658b",
+        "vr_lightmix/elements.py": "cc77f61699b6856854559a62ba71852e2b129e554b11f39564f2659d2276f7f3",
         "vr_lightmix/look.py": "146bda0634b10396a1bd6aa6f6c9029f88ea2a9f113e0189973e50fda40882cf",
         "vr_lightmix/look_style.py": "7407524a25160ed9c97582e308b2b9c9dc9f4c4f4f06900a17097fd53772094e",
         "vr_lightmix/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
@@ -88,11 +88,11 @@
         "vr_lightmix/ui.py": "1f1597a678a8e5a116304120e64f53f84a66d2856d7f2717f7568a491b42cf78",
         "VR_LightmixSetup.ms": "34dfbcf7bdfff06890aab6b7d38b322a7ff42d8c325c60c4f782fe81d81a7ab3"
       },
-      "notes": "New rounded dark look, matching Batch Render.",
       "name": "VR Lightmix Setup",
       "main": "VR_LightmixSetup.ms",
       "type": "ms",
       "description": "Adds LightMix and LightSelect render elements (Corona or V-Ray)",
+      "notes": "Newly added Corona elements use shorter output names while the setup list keeps its original labels.",
       "min_max": 2024
     },
     {
