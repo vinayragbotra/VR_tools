@@ -29,31 +29,33 @@
   "tools": [
     {
       "id": "network-sanity-check-py",
-      "version": "1.1.20",
-      "package": "packages/network-sanity-check-py/1.1.20.zip",
-      "sha256": "8a044d24c13c7f58b2dad27285ed326c0afb1c65741af0cce4a63013999a0a3e",
+      "version": "1.2.0",
+      "package": "packages/network-sanity-check-py/1.2.0.zip",
+      "sha256": "728232ec4e3665ab774dbc55621db14c1993ed27baac661a67a6d26e707e0e2e",
       "files": {
         "NetworkSanityCheck_py.ms": "aaefdee5467f2d16021a9e32d48d3f4fe4a8663154271d13c9d10ac106757947",
-        "nsc/__init__.py": "f4d688eb4dc79f5a1273440fefea06f64e7e178ec39f1eba5393c494a13c3080",
-        "nsc/__main__.py": "e6b0b3a625575e84efbd350bd75571ce989379d2bf7983d448db06d0bd48201a",
-        "nsc/collection.py": "8bc146f37950389ae5ec6809fe1250970ab926d65fd6851aac8b8c83acf789e4",
+        "nsc/__init__.py": "09066d41dddc2a1a51db66a99b2f596ffe1b3ec25b07915fc877865c2f6c65d4",
+        "nsc/__main__.py": "401f21b8bc308af46e3cd139184914f158c57194fd003ca7164514f5bd2a366e",
+        "nsc/collection.py": "e95c8cc13d2dec9bef48acfec57b43adc48a359be83bb21ce739e16fdd9c95c0",
+        "nsc/safe_collect.py": "e9b46bbe141c764f4f49bd0b6e3691597620399d8efeaf2da57f3da4763194e5",
+        "nsc/review.py": "d2eb9c9cf92d8ccbd54174da52a4cb30d8d3601928e8c487a1d9d5c79c82c503",
         "nsc/config.py": "7fc1611a83a6f195d5235e2c79a49e1d0b13590898dec3e92459cf5cd5cacb2a",
-        "nsc/export_selected.py": "04ca5c391fc148ae727a83173874b8a99a4705ffcd97f979310c145959436a78",
+        "nsc/export_selected.py": "ded958fd974c200f74c4773680afda97366c24c0121d921061f29de60e1bfaca",
         "nsc/helpers.ms": "8241a2de6167af7277f3e8aa5c88f382eae8f5d2f529d9ca66e29ca205277217",
         "nsc/look.py": "146bda0634b10396a1bd6aa6f6c9029f88ea2a9f113e0189973e50fda40882cf",
         "nsc/look_style.py": "7407524a25160ed9c97582e308b2b9c9dc9f4c4f4f06900a17097fd53772094e",
-        "nsc/maxops.py": "6a1d036a4f31b23dc7d2000f9c2cb3f0ffb45fddc724c218ec3d6f0c8c2561c8",
-        "nsc/ops.py": "7240f5e32719a183958eebf2cbfe2b50f90bc843b050d8ba5f978fe4537c03b3",
+        "nsc/maxops.py": "255f2eced0662e0b883a5d6367defc5bb4f812f5aa3bdd3563a663df27bd83ac",
+        "nsc/ops.py": "eff8de848e12159e1f7ec288a14135e6735b8656750ea2e63cc6f543cebe917d",
         "nsc/qt.py": "0b258740cabaaaff7f817cd822caa33a3f94c75b401fd823eb62890741d12c4f",
-        "nsc/scan.py": "0b139b147ad244f419444765499ecbd79b26069785d614f1f4500b742c34ef92",
-        "nsc/ui.py": "1268253d7e76921a904f06e550214c3f4b77a79a3713be775b280b9b53d85d60"
+        "nsc/scan.py": "71fbe58ad89a215232fd82d0ec7fdf46d226bbe9c20d59ed92a3f9dfc6140bd3",
+        "nsc/ui.py": "12ced24c7623ba9fb51625c83b3a7aae415a0f6f4841c6234461967203995d12"
       },
       "name": "VR Asset Tracker",
       "main": "NetworkSanityCheck_py.ms",
       "type": "ms",
       "description": "Find, verify, collect, and relink scene assets in 3ds Max",
       "min_max": 2024,
-      "notes": "Safer collecting and archiving: same-name files are no longer mixed up, and existing folders are never deleted. UDIM textures are supported, XRef scenes stay linked, full scans are much faster, and Prepare for render also collects textures."
+      "notes": "IFL lists and frames are excluded from Maps by default. Review texture conflicts before copying. Preserve existing files, verify links and export a collection report."
     },
     {
       "id": "remove-all-render-effects",
