@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-27T13:51:55.996888+00:00",
+  "published": "2026-12-28T15:32:05.395923+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.15",
@@ -120,23 +120,23 @@
     },
     {
       "id": "batch-render-setup",
-      "version": "2.6.2",
-      "package": "packages/batch-render-setup/2.6.2.zip",
-      "sha256": "40c0032a4f74f95a46c3fc05fb1d990d513ec4b1c913d7e94177a456f4cae6b6",
+      "version": "2.6.3",
+      "package": "packages/batch-render-setup/2.6.3.zip",
+      "sha256": "c6a9d67a5d49853c801eb3e6d0f8dbbb4d4b8830a32a1063b66eb1548ec1aae1",
       "files": {
         "BatchRenderSetup.ms": "17623a0e7f4fd0bc2748675b7bcb361afca0897da6e62eadc3b0b02c86df2905",
-        "vr_batch/denoise.py": "5dc6ed51532b91b49d0fe96f3bcc5817ff41ad36f3f678667a74b8d5b0fae517",
-        "vr_batch/look.py": "469504c62454344cf714a1364e111a8de9c309988bb96aded71e74c2926d0405",
-        "vr_batch/look_style.py": "ee005518d0da4a29e89b474d0aaefb24472fd222bc56c7620a54ceeb45d64796",
+        "vr_batch/denoise.py": "cca49b65471208f819d3203b9e5ad3421d721db80185d40d69d8628e399562ea",
+        "vr_batch/look.py": "a0869d00ab0b295ef197a28c2d2b4c4e8c42a15e4f315cb4fb3da476a772004c",
+        "vr_batch/look_style.py": "71642124df8e110eb60c0865a3340106cea1e13931b5d2d93acd28230fa77e0b",
         "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_batch/tool.py": "be0ff78b4321206de6a56a4a37461cd9d5c92fd5ba66d3fceb36058b34b12c64",
-        "vr_batch/ui.py": "bec4954f1337a83d4179ba0bd0a383c2f37e687915d58d44402560407631908e"
+        "vr_batch/tool.py": "7afa8d9e125e04c7fcbdee0c88eeeca70737c7f5d4321f0880cfa3abb8d3d056",
+        "vr_batch/ui.py": "65a25b9ef6bc50e467ebee8a314f84e71c1df5d040b0f35178b0967fb7f310e7"
       },
       "name": "Batch Render Setup",
       "main": "BatchRenderSetup.ms",
       "type": "ms",
       "description": "Batch render setup utility with preview and final passes",
-      "notes": "Project name can be edited for any saved scene. Preview renders as JPG or PNG, and the layout stays still between Preview and Final. New rounded dark look with one-click choices and switches. Opens correctly after an update without restarting Max. V-Ray Final saves Beauty and every render element as separate files in the chosen format, with Beauty and ticked passes denoised. Protects existing Batch Render views and restores scene settings. V-Ray GPU quality, Intel denoising and Corona AI engines. Farm workers use steps stored in the submitted scene. Verify one net render before relying on it. Pop-up messages match the new look.",
+      "notes": "Compact layout with aligned inputs, stable camera list and separate Format row. Corona Final defaults to all compatible passes. Only the element list collapses. Cancel, Esc or close stops submission at the save prompt.",
       "min_max": 2024
     },
     {
