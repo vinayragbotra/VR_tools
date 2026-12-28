@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "published": "2026-12-28T15:32:05.395923+00:00",
+  "published": "2026-12-28T15:54:22.610589+00:00",
   "manager": {
     "id": "vr-tools-manager",
     "version": "2.1.15",
@@ -120,23 +120,23 @@
     },
     {
       "id": "batch-render-setup",
-      "version": "2.6.3",
-      "package": "packages/batch-render-setup/2.6.3.zip",
-      "sha256": "c6a9d67a5d49853c801eb3e6d0f8dbbb4d4b8830a32a1063b66eb1548ec1aae1",
+      "version": "2.6.4",
+      "package": "packages/batch-render-setup/2.6.4.zip",
+      "sha256": "3bd5823284739893c7ea9444bc124cd267db0c2259a844ab3410fa53392b2ee0",
       "files": {
         "BatchRenderSetup.ms": "17623a0e7f4fd0bc2748675b7bcb361afca0897da6e62eadc3b0b02c86df2905",
         "vr_batch/denoise.py": "cca49b65471208f819d3203b9e5ad3421d721db80185d40d69d8628e399562ea",
         "vr_batch/look.py": "a0869d00ab0b295ef197a28c2d2b4c4e8c42a15e4f315cb4fb3da476a772004c",
-        "vr_batch/look_style.py": "71642124df8e110eb60c0865a3340106cea1e13931b5d2d93acd28230fa77e0b",
+        "vr_batch/look_style.py": "d510d311b47a26e9b07f77bb15513f15a5b693ae17feee8d70e2173271f65ae2",
         "vr_batch/screen_layout.py": "c92829e368bd68d0a513ca70be6e8ff1ebe12607da137cac34bea140a37d2121",
-        "vr_batch/tool.py": "7afa8d9e125e04c7fcbdee0c88eeeca70737c7f5d4321f0880cfa3abb8d3d056",
-        "vr_batch/ui.py": "65a25b9ef6bc50e467ebee8a314f84e71c1df5d040b0f35178b0967fb7f310e7"
+        "vr_batch/tool.py": "81d56cd8e394f4693b527442437ef176aa19ff559bd39b3131beeee45628a9a2",
+        "vr_batch/ui.py": "0eb64957981fe74e6598e16b547ab1ed62c82e85a4c3ab7b8b9e4581689ab6d8"
       },
       "name": "Batch Render Setup",
       "main": "BatchRenderSetup.ms",
       "type": "ms",
       "description": "Batch render setup utility with preview and final passes",
-      "notes": "Compact layout with aligned inputs, stable camera list and separate Format row. Corona Final defaults to all compatible passes. Only the element list collapses. Cancel, Esc or close stops submission at the save prompt.",
+      "notes": "Larger 10.5 pt text and 11 pt section headings, wider aligned controls and a 960 x 850 default window with compact camera rows.",
       "min_max": 2024
     },
     {
