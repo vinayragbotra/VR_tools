@@ -292,6 +292,21 @@
       "description": "Explore 360 panoramas from Corona Beauty or an image file. Drag to look around and scroll to zoom.",
       "notes": "New rounded dark look, matching Batch Render. Releases temporary bitmaps promptly, corrects image orientation on the GPU and skips repeated IR captures between passes. Use Refresh for an immediate full-resolution update.",
       "min_max": 2025
+    },
+    {
+      "id": "camera-shots",
+      "version": "1.0.0",
+      "package": "packages/camera-shots/1.0.0.zip",
+      "sha256": "76eef80d2c04c3239cf1a33cb864b3fddf8ccc65f63fd8a68a8c44c87a76c868",
+      "files": {
+        "CameraShots.ms": "ce1aad85743981b4eb4b003478981b1714804099f9155bc9b1124cb1fa657cd7"
+      },
+      "name": "Camera Shots",
+      "main": "CameraShots.ms",
+      "type": "ms",
+      "description": "Save clean viewport PNGs from checked cameras with optional camera names.",
+      "notes": "Defaults to _renders\\_prev\\_ss beside the saved scene.",
+      "min_max": 2024
     }
   ]
 }
